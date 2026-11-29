@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 // Cria interface de entrada/saída via stdin e stdout do Node
 import readline from 'node:readline/promises';
 import { stdin as input, stdout as output } from 'node:process';
@@ -25,6 +26,10 @@ import { iniciarMenuPrincipal } from './menus/MenuPrincipal.js';
 
 async function bootstrap(): Promise<void> {
     const rl = readline.createInterface({ input, output });
+=======
+import { MenuPrincipal } from './menus/MenuPrincipal.js';
+import { pool } from './config/database.js';
+>>>>>>> ed42709 (fix: adiciona extensão .js nas importações de MenuPrincipal e database)
 
     try {
         // Instancia uma única vez os repositórios compartilhados em memória
