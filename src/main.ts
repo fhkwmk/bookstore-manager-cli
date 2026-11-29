@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 // Cria interface de entrada/saída via stdin e stdout do Node
 import readline from 'node:readline/promises';
 import { stdin as input, stdout as output } from 'node:process';
@@ -30,6 +31,10 @@ async function bootstrap(): Promise<void> {
 import { MenuPrincipal } from './menus/MenuPrincipal.js';
 import { pool } from './config/database.js';
 >>>>>>> ed42709 (fix: adiciona extensão .js nas importações de MenuPrincipal e database)
+=======
+import { MenuPrincipal } from './menus/MenuPrincipal.js';
+import { pool } from './config/database.js';
+>>>>>>> e16253d (docs: adiciona .env.example e atualiza README)
 
     try {
         // Instancia uma única vez os repositórios compartilhados em memória

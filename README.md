@@ -40,14 +40,15 @@ A aplicação está organizada em camadas para garantir a separação de respons
 
 ## 🚀 Instalação e Execução
 
-1. Clonar o repositório e instalar as dependências:
+1. **Clonar o repositório e instalar as dependências:**
 
-    ```bash
-    git clone https://github.com/fhkwmk/bookstore-manager-cli.git
-    cd bookstore-manager-cli
-    npm install
-    ```
+   ```bash
+   git clone https://github.com/fhkwmk/bookstore-manager-cli.git
+   cd bookstore-manager-cli
+   npm install
+   ```
 
+<<<<<<< HEAD
 2. Verificar a tipagem do TypeScript (opcional):
 
     ```bash
@@ -67,3 +68,31 @@ A aplicação está organizada em camadas para garantir a separação de respons
 ## 🗄️ Artefatos de Banco de Dados (`database/`)
 * O script SQL (`database/script.sql`) e o DER permanecem na pasta `database/` para documentação da modelagem relacional.
 * Caso deseje consultar a versão anterior integrada ao PostgreSQL, utilize a branch de backup criada no repositório.
+=======
+2. **Configurar as variáveis de ambiente (`.env`):**
+   * Na raiz do projeto, crie o arquivo `.env` a partir do `.env.example`:
+     ```bash
+     cp .env.example .env
+     ```
+   * Preencha as variáveis conforme o seu ambiente PostgreSQL (`src/config/database.ts`):
+     ```env
+     DB_HOST=localhost
+     DB_PORT=5432
+     DB_NAME=bookstore_db
+     DB_USER=postgres
+     DB_PASSWORD=sua_senha
+     ```
+
+3. **Configurar o banco de dados PostgreSQL:**
+   * Crie um banco de dados no seu servidor PostgreSQL chamado `bookstore_db`:
+     ```sql
+     CREATE DATABASE bookstore_db;
+     ```
+   * Conecte-se ao banco `bookstore_db` e execute o script SQL completo localizado em `database/script.sql` (que cria as tabelas `autores`, `clientes`, `livros` e `emprestimos`, insere dados iniciais e traz consultas de relatório).
+
+4. **Executar a aplicação:**
+
+   ```bash
+   npm run dev
+   ```
+>>>>>>> e16253d (docs: adiciona .env.example e atualiza README)
