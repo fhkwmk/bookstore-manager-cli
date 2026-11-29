@@ -34,7 +34,7 @@ A aplicação está organizada em camadas para garantir a separação de respons
 ## ⚙️ Requisitos para Execução
 * **Node.js** instalado na máquina (com suporte a TypeScript).
 * Gerenciador de pacotes **`npm`**.
-* *Nota:* A execução da CLI em memória não exige um servidor PostgreSQL rodando localmente[cite: 16, 19]. Os arquivos de banco continuam disponíveis na pasta `database/` (e a versão anterior baseada em PostgreSQL pode ser consultada na branch de referência correspondente).
+* *Nota:* A execução da CLI em memória não exige um servidor PostgreSQL rodando localmente. Os arquivos de banco continuam disponíveis na pasta `database/` (e a versão anterior baseada em PostgreSQL pode ser consultada na branch de referência correspondente).
 
 ---
 
